@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+# build intermediates
+sharma_office/*/work/
+sharma_office/*/check/
+# regenerated sheet renders (large); JPG + PDF copies live in kesarpur/sheets/
+kesarpur/*.html
+kesarpur/*.png
+kesarpur/*.jpg
+kesarpur/*.pdf
+# private, not for publishing
+*FanArt*
+kesarpur/img/fanart.png
